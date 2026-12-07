@@ -81,3 +81,9 @@ Passwords are stored with `password_hash`; sign-in uses `password_verify`. The S
 **7. How are report files protected?** MIME and size are checked during upload, the filename is randomized, and downloads require an authenticated booking owner (or admin upload path).
 
 **8. What is the many-to-many table for?** `package_tests` connects packages with multiple tests, while each test can appear in multiple packages.
+
+## Public Vercel preview
+
+- Public preview: https://medilab-orcin.vercel.app/
+- Vercel serves the interactive front-end preview from `public/`; bookings, profile, and contact demo data stay in the visitor's browser.
+- The full PHP and MySQL application remains in this repository. Run it with the XAMPP setup above for persistent database-backed accounts, contact submissions, bookings, and admin CRUD.
