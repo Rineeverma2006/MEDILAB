@@ -1,0 +1,1 @@
+<?php require_once __DIR__.'/includes/functions.php';if(!empty($_SESSION['user']['id']))$pdo->prepare('UPDATE users SET remember_hash=NULL WHERE id=?')->execute([$_SESSION['user']['id']]);setcookie('medilab_remember','',['expires'=>time()-3600,'path'=>'/']);$_SESSION=[];session_destroy();header('Location: index.php');exit; ?>
