@@ -1,0 +1,15 @@
+node_modules/
+.env
+.env.*
+.runtime/
+logs/*
+uploads/*
+*.zip
+*.msi
+*.exe
+*.bin
+*.part.*
+*.range.*
+*.netix.*
+.vercel/
+
